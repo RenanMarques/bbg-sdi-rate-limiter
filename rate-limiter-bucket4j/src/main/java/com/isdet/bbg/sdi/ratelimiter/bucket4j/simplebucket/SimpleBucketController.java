@@ -1,4 +1,4 @@
-package com.isdet.bbg.sdi.ratelimiter.bucket4j.api;
+package com.isdet.bbg.sdi.ratelimiter.bucket4j.simplebucket;
 
 import io.github.bucket4j.Bucket;
 import io.github.bucket4j.ConsumptionProbe;
@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.time.Duration;
 
 @RestController
-@RequestMapping("/api")
+@RequestMapping("/simple-bucket")
 public class SimpleBucketController {
 
     Bucket bucket = Bucket.builder()
